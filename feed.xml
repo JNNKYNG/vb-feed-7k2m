@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Sun, 29 Nov 2026 11:14:34 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 21:01:01 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 11/29(일) 주말 휴장, 월요일 아침 지표가 반등 시험대</title>
+      <description>주말이라 숫자는 금요일 마감 그대로이며, 코스피 +4.34%·코스닥 +8.13% 반등은 금리 하락 없이 정책 기대와 메모리 이익 기대만으로 만들어졌다. 코스닥은 로봇주 상한가가 급등 상위를 휩쓴 테마 장세였고 미 10년물 4.93%·30년물 5.32%는 내려오지 않았다. 월요일 아침 한국 산업생산(08:00)과 중국 제조업 PMI(10:30)가 이 기대를 처음 시험한다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-29-pm.mp3" length="3165552" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-11-29-pm</guid>
+      <pubDate>Sun, 29 Nov 2026 21:00:00 +0900</pubDate>
+      <itunes:duration>528</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 11/28(토) 블프 반일장 나스닥 +2.3%, 월요일 정책 시험대</title>
       <description>금요일 미국 조기 폐장에서 나스닥 +2.31%, S&amp;P 500 +1.60% 반등을 마이크론·샌디스크 등 메모리주가 이끌었고 엔비디아는 +0.76%에 그쳤습니다. 같은 날 미 국채 금리는 10년 4.93%, 30년 5.32%로 올라, 할인율 하락이 아닌 메모리 이익 기대가 금리 부담을 이긴 장이었습니다. 한국은 정책 기대로 급반등한 상태에서 월요일 정책 회의 결과, 지수 정기변경 종가, 중국 PMI, 한국 산업생산을 한꺼번에 맞습니다.</description>
