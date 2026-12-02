@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Tue, 01 Dec 2026 21:02:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:00:43 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/2(수) 반도체·전력 5일 상승, 금리 5% 재돌파</title>
+      <description>AI 반도체와 전력 인프라가 미국과 한국 증시를 동시에 끌어올렸지만, 미 10년물 금리는 5.07%로 5%를 재돌파하고 유가는 87달러대로 올라 12월 금리 인상이 가격에 반영됐다. 코스피는 장중 3.3%에서 1.22%로 밀리며 이틀째 윗꼬리를 남겼고, 외국인은 반도체 대형주만 사고 금융투자는 팔았다. 오늘의 반등은 넓은 위험선호가 아니라 메모리 공급부족 서사에 집중된 좁은 랠리이며, 금요일 엔비디아 청문회와 고용보고서가 첫 시험대다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-02-pm.mp3" length="3325824" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-02-pm</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0900</pubDate>
+      <itunes:duration>554</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/1(화) 수출 역대 최대, 코스피 1.2%↑…5,300은 반납</title>
       <description>11월 수출이 1,216억 달러로 두 배 늘며 반도체 호황이 숫자로 확인됐지만, 오후 오픈AI 자금 조달 난항 보도에 반도체 대형주가 상승폭을 반납했습니다. 같은 메모리를 두고 한쪽은 이미 불황을 반영한 저평가로, 미국 무역대표부는 과잉 증설로 보는 정반대 해석이 나왔습니다. 미국은 단기 금리가 오르고 12월 인상이 거의 확실시되는 긴축 국면이라, 이번 반등은 금리 상승을 이겨내야 하는 구조입니다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-04-am</guid>
       <pubDate>Wed, 04 Nov 2026 09:10:00 +0900</pubDate>
       <itunes:duration>306</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[린치] 11/3(화) 삼성전기 — 경기순환</title>
-      <description>삼성전기는 카메라 회사에서 AI 서버의 두 병목인 고용량 MLCC와 FC-BGA 기판을 쥔 부품 회사로 바뀌는 중이며 3분기 영업이익률 18.4%로 10년 내 최고 마진을 기록했다. 이야기가 성공하려면 AI 칩당 MLCC 탑재량 증가와 장기계약이 2027~2028년 업계 증설 물량을 흡수해 판가가 버텨야 한다. 함정은 10년 EPS가 보여주듯 이익이 가격의 파도였다는 점, 그리고 이익 정점에서 PER이 싸 보이는 순간이 가장 위험하다는 점이다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-03-lynch.mp3" length="3425760" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-03-lynch</guid>
-      <pubDate>Tue, 03 Nov 2026 23:20:00 +0900</pubDate>
-      <itunes:duration>571</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
