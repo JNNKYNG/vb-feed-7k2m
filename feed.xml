@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Wed, 02 Dec 2026 21:00:43 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:57:34 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/3(목) 엔비디아 발 반도체 −2.6%, 방어주로 회전</title>
+      <description>간밤 미국은 엔비디아 대중 수출 이슈 재점화로 반도체가 2.6% 빠지고 제약·헬스케어 등 방어주로 자금이 이동했다. 민간고용이 예상을 밑돌았는데도 2년물이 더 크게 오르며 10년물은 5.07%를 유지했다. 오늘 밤 미·일 재무장관 엔화 회담과 젠슨 황 상원 청문회가 이어진다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-03-am.mp3" length="1411776" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-03-am</guid>
+      <pubDate>Thu, 03 Dec 2026 12:10:00 +0900</pubDate>
+      <itunes:duration>235</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/2(수) 반도체·전력 5일 상승, 금리 5% 재돌파</title>
       <description>AI 반도체와 전력 인프라가 미국과 한국 증시를 동시에 끌어올렸지만, 미 10년물 금리는 5.07%로 5%를 재돌파하고 유가는 87달러대로 올라 12월 금리 인상이 가격에 반영됐다. 코스피는 장중 3.3%에서 1.22%로 밀리며 이틀째 윗꼬리를 남겼고, 외국인은 반도체 대형주만 사고 금융투자는 팔았다. 오늘의 반등은 넓은 위험선호가 아니라 메모리 공급부족 서사에 집중된 좁은 랠리이며, 금요일 엔비디아 청문회와 고용보고서가 첫 시험대다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-04-pm</guid>
       <pubDate>Wed, 04 Nov 2026 20:56:00 +0900</pubDate>
       <itunes:duration>605</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/4(수) AMD·아리스타 가이던스 상향, AI 수요 재확인</title>
-      <description>미국은 반도체 반등으로 나스닥 +0.83%, S&amp;P 500 +0.36%, 다우 −0.38% 혼조 마감. 장 마감 후 AMD(데이터센터 +97%, 4분기 가이던스 170억 달러)·아리스타·슈퍼마이크로·아스테라랩스가 모두 가이던스를 올려 AI 수요가 재확인됐다. 반면 미 10년물은 4.95%로 올랐고 유가는 WTI 96달러로 이틀째 하락, 코스피는 09:00 5,790(+2.5%)으로 출발했다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-04-am.mp3" length="1834128" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-04-am</guid>
-      <pubDate>Wed, 04 Nov 2026 09:10:00 +0900</pubDate>
-      <itunes:duration>306</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
