@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Thu, 03 Dec 2026 11:57:34 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:01:55 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/3(목) 데이터센터發 전력주 폭등, 코스피 6일째 상승</title>
+      <description>간밤 미국은 반도체가 2.6% 빠지고 대형주 지수가 보합이었지만, 코스피는 구글 데이터센터 투자·코어위브 대출 흥행·미국 인허가 개혁법을 재료로 3.17% 올라 6일 연속 상승했다. 미국 데이터센터 전력 증설이 2028년 52GW로 가속한다는 추정이 전력·건설 랠리를 뒷받침하지만, 2028년분 상당수는 아직 착공 전이고 일부 주의 정책 심사 위험이 남아 있다. 메모리는 데이터센터 낸드 수요 기대에 올랐으나 낸드 현물가는 고점 대비 약 17% 내려 먼저 식는 신호를 보이고, 밤사이 미국 선물 약세와 비트코인 급락이 오늘 상승분을 시험한다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-03-pm.mp3" length="3138624" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-03-pm</guid>
+      <pubDate>Thu, 03 Dec 2026 21:01:00 +0900</pubDate>
+      <itunes:duration>523</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/3(목) 엔비디아 발 반도체 −2.6%, 방어주로 회전</title>
       <description>간밤 미국은 엔비디아 대중 수출 이슈 재점화로 반도체가 2.6% 빠지고 제약·헬스케어 등 방어주로 자금이 이동했다. 민간고용이 예상을 밑돌았는데도 2년물이 더 크게 오르며 10년물은 5.07%를 유지했다. 오늘 밤 미·일 재무장관 엔화 회담과 젠슨 황 상원 청문회가 이어진다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-04-lynch</guid>
       <pubDate>Wed, 04 Nov 2026 21:54:00 +0900</pubDate>
       <itunes:duration>586</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 11/4(수) 장중 −4% 딛고 반등한 코스피, 배터리·태양광 순환매</title>
-      <description>오늘 시장을 움직인 변수는 AI 수요가 아니라 누가 AI 증설의 비용을 대고 누가 허가하느냐였다. AMD·슈퍼마이크로·아리스타가 가이던스를 올렸지만 코스피는 미국 중간선거발 데이터센터 규제 우려로 장중 −4%까지 밀린 뒤 배터리·태양광·통신 순환매로 반등했다. 메타의 고금리 회사채 조달과 공급 부족·공급 과잉 논쟁까지, 수요보다 증설의 조건이 가격을 정하는 국면이다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-04-pm.mp3" length="3628749" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-04-pm</guid>
-      <pubDate>Wed, 04 Nov 2026 20:56:00 +0900</pubDate>
-      <itunes:duration>605</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
