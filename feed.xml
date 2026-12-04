@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Fri, 04 Dec 2026 12:11:08 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:02:35 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/4(금) OpenAI 매출 쇼크에 코스피 5% 급락</title>
+      <description>코스피가 5% 넘게 빠진 건 간밤 미국 종가가 아니라 한국 장중에 밀린 미국 기술주 선물 때문이었습니다. OpenAI 연환산 매출이 내부 목표를 밑돌았다는 보도가 계기였지만, 엿새 동안 17% 가까이 오른 데 따른 차익실현과 쏠린 포지션 정리가 바탕에 있었습니다. 같은 날 양자내성암호 관련 보안주만 역주행했고, 비트코인 약세는 양자 공포보다 금리와 수급의 영향이 크다는 해석이 나옵니다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-04-pm.mp3" length="4128624" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-04-pm</guid>
+      <pubDate>Fri, 04 Dec 2026 21:01:00 +0900</pubDate>
+      <itunes:duration>688</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/4(금) 양자 보안 쇼크, 반도체↑·비트코인↓ 속 미 증시 혼조</title>
       <description>미국 국가안보국의 양자내성암호 전환 권고에 보안·양자주가 10~20% 급등한 반면 비트코인은 2년여 만의 저점으로 밀렸고, 지수는 S&amp;P 500 +0.06%·나스닥 +0.34%로 평평하게 끝났다. 반도체지수는 +3.9%로 전날 낙폭을 하루 만에 되찾았고 인허가 개혁법 서명으로 전력 재료가 확정됐다. 실업수당 1969년 이후 최저·서비스업 지수 강세 속에 미 10년물 5.09%, 달러는 연고점으로 오늘 밤 고용보고서를 앞두고 있다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-05-pm</guid>
       <pubDate>Thu, 05 Nov 2026 21:02:00 +0900</pubDate>
       <itunes:duration>543</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/5(목) 블루웨이브에 미국은 올랐는데 메모리는 급락</title>
-      <description>민주당의 상·하원 압승과 이란 종전 기대로 유가와 미 10년물 금리가 함께 내려 S&amp;P 500이 1.58% 올랐지만 반도체 섹터는 2.7% 내렸다. 하락 논리는 금리가 아니라 텍사스발 데이터센터 건설 중단 공약에 따른 증설 지연과 메모리·전력설비 수요 둔화였다. 오늘 오전 코스피는 4%대 급락 중이며 SK하이닉스·삼성전자가 낙폭을 이끌고 있다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-05-am.mp3" length="1371168" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-05-am</guid>
-      <pubDate>Thu, 05 Nov 2026 10:45:00 +0900</pubDate>
-      <itunes:duration>229</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
