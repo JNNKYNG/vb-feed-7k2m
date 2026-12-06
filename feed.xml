@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Sun, 06 Dec 2026 01:25:16 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:59:30 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -16,12 +16,12 @@
       <itunes:category text="Investing" />
     </itunes:category>
     <item>
-      <title>[저녁] 12/6(일) 반도체 이중 충격 뒤, FOMC 주간 앞둔 주말</title>
-      <description>금요일 한국은 오픈AI 매출 정체 보도에, 미국은 엔비디아 분기보고서 지연에 연달아 흔들리며 코스피 −5.01%, 엔비디아 −7.79%로 마감했다. 투자자 심리는 '포지션 축소'와 '급락 뒤 반등 기대'로 정반대로 갈려 있다. 주말판에서는 이 충격이 단순한 차익 정리인지 AI 수요·지배구조 재평가인지, 그리고 12/10 FOMC를 앞두고 확인할 조건을 정리한다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-06-pm.mp3" length="3232944" type="audio/mpeg" />
+      <title>[저녁] 12/6(일) 비트코인만 반등, FOMC 주간 개장 대기</title>
+      <description>주말 동안 주식 가격은 그대로였고 움직인 것은 비트코인(하루 +4.7%)뿐이라, 월요일의 질문은 금요일 코스피 −5.01%·엔비디아 −7.79% 충격이 포지션 정리인지 AI 수요 재평가인지로 같다. 한국 주식은 한 달간 미국보다 훨씬 많이 빠졌지만 원화는 오히려 강해져, 나라 문제보다 반도체 업종 문제에 가깝다는 신호다. 이번 주는 엔비디아 분기보고서 기한과 목요일 새벽 FOMC가 하루 간격으로 겹친다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-06-pm.mp3" length="3172176" type="audio/mpeg" />
       <guid isPermaLink="false">2026-12-06-pm</guid>
-      <pubDate>Sun, 06 Dec 2026 01:24:00 +0900</pubDate>
-      <itunes:duration>539</itunes:duration>
+      <pubDate>Sun, 06 Dec 2026 20:59:00 +0900</pubDate>
+      <itunes:duration>529</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
