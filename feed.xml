@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Sun, 06 Dec 2026 20:59:30 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:32:24 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/7(월) 엔비디아 공시 리스크에 반도체 재하락</title>
+      <description>금요일 나스닥 −2.37%, 필라델피아 반도체 −6.40%: OpenAI 매출 정체 보도에 엔비디아의 10-Q 지연과 내부통제 중대 취약점 인정이 겹쳤다. SK하이닉스 자회사 솔리다임의 뉴욕 낸드 공장 철회는 한국 메모리에 직접 닿는다. 고용 −6천 명에도 미 10년물은 5.02%로 소폭 하락에 그쳤고 12월 인상 기대는 유지됐다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-07-am.mp3" length="1178928" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-07-am</guid>
+      <pubDate>Mon, 07 Dec 2026 10:50:00 +0900</pubDate>
+      <itunes:duration>196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/6(일) 비트코인만 반등, FOMC 주간 개장 대기</title>
       <description>주말 동안 주식 가격은 그대로였고 움직인 것은 비트코인(하루 +4.7%)뿐이라, 월요일의 질문은 금요일 코스피 −5.01%·엔비디아 −7.79% 충격이 포지션 정리인지 AI 수요 재평가인지로 같다. 한국 주식은 한 달간 미국보다 훨씬 많이 빠졌지만 원화는 오히려 강해져, 나라 문제보다 반도체 업종 문제에 가깝다는 신호다. 이번 주는 엔비디아 분기보고서 기한과 목요일 새벽 FOMC가 하루 간격으로 겹친다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-07-am</guid>
       <pubDate>Sat, 07 Nov 2026 10:05:00 +0900</pubDate>
       <itunes:duration>187</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[린치] 11/6(금) 버티브 홀딩스 — 경기순환</title>
-      <description>버티브는 AI 데이터센터에 전기를 넣고 열을 빼는 장비를 가장 순수하게 파는 회사로, 수랭·고전압 직류로의 장비 세대교체 한가운데에 있다. 이야기가 이어지려면 클라우드 기업 설비투자가 2027~28년에도 늘고, 정치적 제동이 신규 허가에만 머물고, 쌓아 둔 재고와 선수금이 매출로 바뀌어야 한다. 함정은 이 이익이 2023년에야 생긴 사이클 이익이라는 점으로, 선행 PER 19배가 싸 보이는 지금이 경기순환주가 가장 덜 위험해 보이는 순간일 수 있다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-06-lynch.mp3" length="3882384" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-06-lynch</guid>
-      <pubDate>Fri, 06 Nov 2026 21:54:00 +0900</pubDate>
-      <itunes:duration>647</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
