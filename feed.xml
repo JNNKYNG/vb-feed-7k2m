@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Tue, 08 Dec 2026 09:43:22 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:53:53 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/8(화) 기관이 받친 코스피 2% 반등, 외국인은 사흘째 이탈</title>
+      <description>미국 반도체 급락에도 코스피는 2% 올랐지만, 반등은 기관과 자사주가 받친 것이고 외국인은 사흘째 삼성전자·SK하이닉스를 팔았다. 반등의 축은 2차전지·철강·지주사였고, 지주사 급등은 민간 중심 자본시장 개혁 위원회의 첫 입장과 할인율·주식 수 축소 논리로 설명된다. 미국은 엔비디아 공시 리스크와 메모리 고점론, 목요일 FOMC 인상 전망을 함께 안고 있다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-08-pm.mp3" length="3295008" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-08-pm</guid>
+      <pubDate>Tue, 08 Dec 2026 23:53:00 +0900</pubDate>
+      <itunes:duration>549</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/8(화) 엔비디아 악재에 메모리 고점론까지, 반도체 이틀째 급락</title>
       <description>나스닥 −1.49%, 필라델피아 반도체지수 −3.96%로 반도체 매도가 이틀째 이어졌다. 엔비디아 분기보고서 지연 사유가 내부통제 취약점과 수출규정 문제로 구체화됐고, 메모리 가격 12개월 내 정점 전망에 마이크론이 6.81% 내렸다. 미 금리는 목요일 FOMC·CPI를 앞두고 거의 움직이지 않았다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-09-pm</guid>
       <pubDate>Mon, 09 Nov 2026 23:35:00 +0900</pubDate>
       <itunes:duration>578</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[린치] 11/9(월) 코어위브 — 고성장</title>
-      <description>코어위브는 AI 연산 임대 시장에서 가장 크고 가장 빨리 자란 회사로, 1,040억 달러가 넘는 수주 잔고로 수년치 매출이 계약돼 있다. 성공하려면 계약 전력이 제때 가동되고 칩 감가와 이자를 내고도 남는 이익이 2028년 전후에 실제로 나와야 한다. 함정은 성장의 연료가 15%에 근접한 금리의 빚이고, 낮은 값에 묶인 장기 계약 탓에 임대료 상승의 혜택이 제한된다는 점이다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-09-lynch.mp3" length="3982557" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-09-lynch</guid>
-      <pubDate>Mon, 09 Nov 2026 23:32:00 +0900</pubDate>
-      <itunes:duration>664</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
