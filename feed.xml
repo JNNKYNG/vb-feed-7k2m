@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Wed, 09 Dec 2026 20:59:11 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:55:07 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[딥다이브] 12/9(수) 엔비디아 — 경기순환 · 드러켄밀러 역풍</title>
+      <description>엔비디아는 AI 데이터센터 매출이 1년 만에 두 배가 되고 영업이익률이 66%인데, 주가는 고점의 절반 수준에서 선행 PER 9배에 거래된다. 시장은 고객 투자 사이클이 정점을 지나 이익이 꺾일 것과, 내부통제 결함 때문에 그 이익 숫자를 믿기 어렵다는 것을 동시에 걱정한다. 10-Q가 매출 수정 없이 나오고 4분기 총마진이 71% 위에서 버티며 재고 증가가 멈춰야 하고, 낮은 PER이 경기순환주 정점의 전형적인 얼굴이라는 점이 함정이다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-09-lynch.mp3" length="3706797" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-09-lynch</guid>
+      <pubDate>Wed, 09 Dec 2026 21:54:00 +0900</pubDate>
+      <itunes:duration>618</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/9(수) FOMC 앞 반도체 매도, 코스피 5,300 반납</title>
       <description>금리 인상이 거의 확실시된 FOMC와 브로드컴 실적, 엔비디아 분기보고서 기한, 국내 동시만기를 앞두고 외국인과 기관이 가장 많이 오른 대형 반도체부터 덜어냈다. 미국에서도 반도체는 사흘 연속 밀리고 보안·소프트웨어·네트워크로 순환이 일어났지만 매수세는 소수 대형주에 집중됐다. 단기 금리가 더 오르는 평탄화 속 미 10년물은 5%를 웃돌아, 지금의 순환매는 위험선호 확산이 아니라 위험 회피 속 자리 옮기기에 가깝다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-11-pm</guid>
       <pubDate>Thu, 12 Nov 2026 01:58:00 +0900</pubDate>
       <itunes:duration>626</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/10(화) 유가 급락·반도체 반등, 나스닥 +2.74%</title>
-      <description>유가 급락과 반도체 반발 매수로 S&amp;P500 +2.35%, 나스닥 +2.74% 상승했고 엔비디아만 이사회 조사 착수로 4.28% 하락했다. 메모리·장비·광통신·전력이 동반 급등했지만 미 2년물 4.57%, 10년물 4.88%로 금리는 오히려 올랐다. 랠리의 동력은 금리 완화가 아니라 유가·지정학 완화와 AI 수요 재확인이며, 오늘 밤 10월 CPI가 그 지속 여부를 시험한다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-10-am.mp3" length="1566720" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-10-am</guid>
-      <pubDate>Tue, 10 Nov 2026 11:05:00 +0900</pubDate>
-      <itunes:duration>261</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
