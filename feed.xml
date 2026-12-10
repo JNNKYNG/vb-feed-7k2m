@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Thu, 10 Dec 2026 11:25:09 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 21:40:57 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/10(목) 이벤트 3관문 통과, 반도체가 끈 코스피 1.7%↑</title>
+      <description>연준 금리 결정, 브로드컴 실적, 엔비디아 분기보고서라는 세 관문이 최악 없이 지나가자 코스피는 반도체가 이끄는 반등으로 1.7% 올랐다. 연준은 내년 두 차례 추가 인상을 시사했지만 1월 신호는 주지 않았고, 미 10년물 금리는 4.93%로 오히려 내려와 시장은 '인상의 끝'에 먼저 베팅하고 있다. 다만 외국인은 SK하이닉스를 6거래일째 순매도해 반등을 받친 것은 여전히 국내 수급이다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-10-pm.mp3" length="3303360" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-10-pm</guid>
+      <pubDate>Thu, 10 Dec 2026 21:36:00 +0900</pubDate>
+      <itunes:duration>551</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/10(목) 매파 점도표에도 반도체 반등, 동시만기 대기</title>
       <description>연준이 금리를 0.25%p 올리고 내년 두 차례 추가 인상을 시사했지만, 시장의 추가 긴축 반영폭은 거의 그대로였고 미 10년물 금리는 오히려 5% 아래로 내려왔다. 반도체는 마이크론 급등과 브로드컴의 강한 AI 반도체 가이던스로 반등한 반면, 대형 소프트웨어와 보안주는 밀렸다. 오늘은 국내 선물옵션 동시만기와 TSMC 11월 매출, 밤 미국 소비자물가가 이어진다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-11-am</guid>
       <pubDate>Thu, 12 Nov 2026 02:10:00 +0900</pubDate>
       <itunes:duration>287</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[린치] 11/11(수) 엔비디아 — 경기순환</title>
-      <description>엔비디아는 AI 데이터센터 연산 장비를 거의 혼자 공급하며 분기 매출을 1년 만에 두 배로 키웠지만 주가수익비율은 10년 중 가장 낮은 수준이다. 이야기가 이어지려면 빅테크 설비투자가 내년에도 늘고, 차세대 제품 전환이 마진 하락을 메우며, 크게 불어난 공급 약정과 재고가 매출로 소화돼야 한다. 함정은 재고가 먼저 쌓인 뒤 이익이 반토막 나는 과거 사이클의 반복과, 고객 금융으로 넓어진 대차대조표가 하강기에 손실을 키우는 경로다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-11-lynch.mp3" length="3760941" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-11-lynch</guid>
-      <pubDate>Thu, 12 Nov 2026 02:06:00 +0900</pubDate>
-      <itunes:duration>627</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
