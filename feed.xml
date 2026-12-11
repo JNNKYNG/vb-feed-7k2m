@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Fri, 11 Dec 2026 23:10:01 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:13:53 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -22,6 +22,15 @@
       <guid isPermaLink="false">2026-12-11-lynch</guid>
       <pubDate>Fri, 11 Dec 2026 23:12:00 +0900</pubDate>
       <itunes:duration>646</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>[저녁] 12/11(금) AI 자금 불안 재점화, 코스피 5.4% 급락</title>
+      <description>12월 초순 반도체 수출이 역대 최대였는데도 코스피는 5.36% 급락했다. 미국 데이터센터 공사 중단으로 불거진 인공지능 인프라 자금조달 불안이 장비·부품·전력기기 발주 지연 우려로 번졌고, 외국인과 기관은 삼성전자·SK하이닉스를 함께 팔았다. 같은 날 국채 금리는 내리고 금은 올라, 시장은 현재 숫자보다 다음 주문을 할인하는 위험회피 국면에 들어섰다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-11-pm.mp3" length="3568752" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-11-pm</guid>
+      <pubDate>Fri, 11 Dec 2026 23:08:00 +0900</pubDate>
+      <itunes:duration>595</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-13-am</guid>
       <pubDate>Fri, 13 Nov 2026 14:00:00 +0900</pubDate>
       <itunes:duration>226</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 11/12(목) 엔비디아 CEO 리스크에 멈춘 반등</title>
-      <description>미국 정규장은 코어위브 실적이 AI 인프라 자금조달 우려를 덜며 반도체가 4.9% 반등했다. 그러나 장 마감 뒤 엔비디아 CEO 거취 보도가 나오며 코스피는 0.61%, 코스닥은 1.22% 하락했고 업종보다 실적에 따른 종목 차별화가 두드러졌다. CPI 이후 긴축 기대로 달러는 1년 반 고점, 엔화는 160엔 문턱이다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-12-pm.mp3" length="3234240" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-12-pm</guid>
-      <pubDate>Thu, 12 Nov 2026 20:59:00 +0900</pubDate>
-      <itunes:duration>539</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
