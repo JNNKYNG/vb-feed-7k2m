@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Thu, 10 Dec 2026 21:40:57 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:12:51 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/11(금) CPI 부합에도 AI 자금 불안, 나스닥 3%↓</title>
+      <description>11월 미국 소비자물가는 예상에 정확히 부합했지만, 엔비디아의 수출통제 제재금 가능성과 데이터센터 공사 중단에 따른 인공지능 자금조달 불안이 겹치며 미국 3대 지수가 3% 안팎 급락했다. 금리는 내리고 달러는 오르는 위험회피 조합 속에 2년·10년 금리차는 올해 가장 좁아졌다. 코스피는 낮 12시 무렵 4.6% 내렸고 SK하이닉스는 7% 넘게 빠지며 120만 원 아래로 내려왔다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-11-am.mp3" length="1610640" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-11-am</guid>
+      <pubDate>Fri, 11 Dec 2026 12:30:00 +0900</pubDate>
+      <itunes:duration>268</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/10(목) 이벤트 3관문 통과, 반도체가 끈 코스피 1.7%↑</title>
       <description>연준 금리 결정, 브로드컴 실적, 엔비디아 분기보고서라는 세 관문이 최악 없이 지나가자 코스피는 반도체가 이끄는 반등으로 1.7% 올랐다. 연준은 내년 두 차례 추가 인상을 시사했지만 1월 신호는 주지 않았고, 미 10년물 금리는 4.93%로 오히려 내려와 시장은 '인상의 끝'에 먼저 베팅하고 있다. 다만 외국인은 SK하이닉스를 6거래일째 순매도해 반등을 받친 것은 여전히 국내 수급이다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-12-am</guid>
       <pubDate>Thu, 12 Nov 2026 12:45:00 +0900</pubDate>
       <itunes:duration>275</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/11(수) CPI 상회·금리 5%, 코어위브가 받친 반등</title>
-      <description>미국 10월 근원 소비자물가가 전월비 0.3%로 예상을 웃돌며 2년물이 하루 20bp 뛰고 10년물이 5%에 닿았고, 나스닥은 0.74% 내렸다. 장 마감 후 코어위브가 매출 168% 증가와 연간 가이던스 상향, 고객 선급금 유입 전망으로 AI 인프라 자금조달 우려를 상쇄했다. 한국장은 금리보다 이 현금흐름 재료를 택해 코스피 2.6%, 코스닥 5.6% 반등했다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-11-am.mp3" length="1721088" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-11-am</guid>
-      <pubDate>Thu, 12 Nov 2026 02:10:00 +0900</pubDate>
-      <itunes:duration>287</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
