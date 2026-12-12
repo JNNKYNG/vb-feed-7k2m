@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Fri, 11 Dec 2026 23:13:53 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:55:00 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/12(토) 반도체 반등에 나스닥 1.1%↑, 유가 6%↓</title>
+      <description>금요일 미국 증시는 반도체가 목요일 낙폭을 일부 되돌리며 나스닥이 1.09% 올랐지만, 유가가 하루 6% 가까이 빠지며 다우는 0.31% 내렸다. 위험선호가 돌아온 날에도 미 10년물 금리는 4.88%로 더 내려가, 금리 하락을 피난 매수로만 보기 어렵게 됐다. 주간으로는 S&amp;P500이 3.2% 내려 10월 고점 대비 9.6% 낮은 조정 문턱에 섰고, 한국은 월요일 반도체 되돌림과 외국인 수급을 확인해야 한다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-12-am.mp3" length="1270224" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-12-am</guid>
+      <pubDate>Sat, 12 Dec 2026 10:50:00 +0900</pubDate>
+      <itunes:duration>212</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[딥다이브] 12/11(금) 어도비 — 저성장 · 드러켄밀러 역풍</title>
       <description>어도비는 1년에 100억 달러 가까운 현금을 버는 구독 소프트웨어 회사인데 이익의 11배에 거래되고, 사업 성장은 3%로 멈춰 가지만 매년 주식의 8~9%를 사들여 주당이익을 두 자릿수로 늘린다. 이야기가 성공하려면 인공지능 유료 매출과 마케팅 소프트웨어가 크리에이티브 좌석 감소보다 빨리 커서 구독 성장률이 3% 아래로 더 내려가지 않아야 한다. 함정은 매출이 멈춘 회사의 낮은 주가배수가 싸다는 뜻이 아니라 성장이 끝났다는 가격일 수 있다는 점이다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-13-pm</guid>
       <pubDate>Fri, 13 Nov 2026 21:00:00 +0900</pubDate>
       <itunes:duration>546</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/13(금) 젠슨 황 사임, 시장은 '엔비디아만의 문제'로</title>
-      <description>젠슨 황의 CEO 사임에 엔비디아는 4.36% 내렸지만 AMD·브로드컴은 5%대 올라 시장은 이를 엔비디아 단독 악재로 처리했다. 진짜 압력은 유가 급등발 금리 상승으로, 미 2년물 4.88%·10년물 5.13%에 30년물 입찰도 부진했다. 네비우스 급락은 수요가 아니라 데이터센터 공급 지연 때문이라 AI 인프라 수요 서사는 유지됐다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-13-am.mp3" length="1355760" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-13-am</guid>
-      <pubDate>Fri, 13 Nov 2026 14:00:00 +0900</pubDate>
-      <itunes:duration>226</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
