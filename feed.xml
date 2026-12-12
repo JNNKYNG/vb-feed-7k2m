@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Sat, 12 Dec 2026 10:55:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:04:58 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/13(일) 자사주 끝나는 주, 외국인 매도 멈출까</title>
+      <description>금요일 코스피 5.36% 급락은 이익 하향이 아니라 값매김과 수급의 하락이었다. 같은 주 코스피 12개월 이익 전망은 오히려 올랐지만, 개인 매수 여력이 줄어든 가운데 시장을 받쳐 온 SK하이닉스 자사주 매입이 15일 끝난다. 미국 반도체 반등이 월요일 한국으로 넘어오는지, 외국인 매도가 멈추는지가 이번 주 첫 확인점이다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-13-pm.mp3" length="2911824" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-13-pm</guid>
+      <pubDate>Sun, 13 Dec 2026 03:10:00 +0900</pubDate>
+      <itunes:duration>485</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/12(토) 반도체 반등에 나스닥 1.1%↑, 유가 6%↓</title>
       <description>금요일 미국 증시는 반도체가 목요일 낙폭을 일부 되돌리며 나스닥이 1.09% 올랐지만, 유가가 하루 6% 가까이 빠지며 다우는 0.31% 내렸다. 위험선호가 돌아온 날에도 미 10년물 금리는 4.88%로 더 내려가, 금리 하락을 피난 매수로만 보기 어렵게 됐다. 주간으로는 S&amp;P500이 3.2% 내려 10월 고점 대비 9.6% 낮은 조정 문턱에 섰고, 한국은 월요일 반도체 되돌림과 외국인 수급을 확인해야 한다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-13-lynch</guid>
       <pubDate>Fri, 13 Nov 2026 21:52:00 +0900</pubDate>
       <itunes:duration>620</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 11/13(금) 금리 쇼크에 외국인 반도체 매도, 코스피 −1%</title>
-      <description>엔비디아 CEO 교체는 시장이 엔비디아 고유 리스크로 격리해 경쟁사와 대형 클라우드로 돈이 옮겨갔고 미국 지수 낙폭은 0.3%대에 그쳤다. 지수를 실제로 누른 건 유가 급등과 단기금리 급등, 12월·3월 금리 인상 기대 확대라는 매크로 경로였다. 한국에선 외국인이 대형 반도체를 5,475억 원 팔아 코스피가 0.98% 내렸고, 금융·건설·AI 칩 설계·로봇으로 순환매가 돌았다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-13-pm.mp3" length="3276381" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-13-pm</guid>
-      <pubDate>Fri, 13 Nov 2026 21:00:00 +0900</pubDate>
-      <itunes:duration>546</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
