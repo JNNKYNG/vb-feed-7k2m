@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Sun, 13 Dec 2026 22:18:59 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:05:00 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/14(월) 칩은 반등, 네오클라우드는 또 급락</title>
+      <description>금요일 미국 증시에서 반도체는 4% 넘게 반등했지만 데이터센터를 빌려주는 네오클라우드와 서버 리스 업체는 다시 급락해, 시장이 칩 수요와 데이터센터 금융을 따로 보고 있음을 확인했다. 주말 셧다운은 피했지만 연준 인사들의 매파 발언에 1월 인상 확률은 80%로 올랐고, 이번 주에는 유럽·영국·일본 중앙은행 결정과 오라클·마이크론 실적이 몰려 있다. 코스피는 1.3% 올랐지만 SK하이닉스는 120만 원을 되찾지 못한 채 자사주 매입 종료를 앞두고 있다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-14-am.mp3" length="1541952" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-14-am</guid>
+      <pubDate>Mon, 14 Dec 2026 15:55:00 +0900</pubDate>
+      <itunes:duration>257</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/13(일) 월요일, 미국 반등이 외국인 매도 이길까</title>
       <description>금요일 코스피 5.36% 급락 뒤 미국 반도체가 반등했지만, 우리 시장은 아직 그 반등을 반영하지 못했다. 이익 전망은 오히려 올랐고 외국인 반도체 보유도 이미 가벼운 반면, 개인 매수 여력은 줄고 시장을 받쳐 온 SK하이닉스 자사주 매입이 15일 끝난다. 월요일 아침 일본 단칸 지수와 엔화, 그리고 자사주 종료 뒤 외국인 순매매가 이번 주 방향을 가른다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-14-am</guid>
       <pubDate>Sat, 14 Nov 2026 22:40:00 +0900</pubDate>
       <itunes:duration>218</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 11/14(토) 물가는 식어도 금리 5.15%, AI 반도체 또 하락</title>
-      <description>미국 10월 생산자물가가 예상보다 낮게 나왔지만 미 10년물 금리는 5.15%에서 움직이지 않았다. 그 사이 AMD·코어위브·엔비디아 등 AI 반도체가 다시 밀리며 나스닥이 0.91% 내렸다. 최근 3개월 반도체 −17.4% 대 헬스케어 +12.6%로 이어진 방어주 우위 구도가 한 주 더 연장됐다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-14-pm.mp3" length="3224160" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-14-pm</guid>
-      <pubDate>Sat, 14 Nov 2026 22:22:00 +0900</pubDate>
-      <itunes:duration>537</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
