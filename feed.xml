@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Mon, 14 Dec 2026 21:20:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:30:00 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[딥다이브] 12/14(월) 오라클 — 우량 · 드러켄밀러 역풍</title>
+      <description>오라클은 10년 동안 이익을 꾸준히 늘려 온 데이터베이스 우량주가 현금과 신용을 걸고 AI 데이터센터 임대 회사로 변신하는 중이다. 주가는 고점 대비 60% 넘게 빠져 이익의 15배까지 내려왔지만 최근 1년 잉여현금흐름은 약 마이너스 290억 달러이고, 성공하려면 최대 고객이 실제로 돈을 내고 설비투자가 정점을 지나 현금흐름이 흑자로 돌아서야 한다. 함정은 15~19년짜리 임차 의무와 5년짜리 고객 계약의 기간 불일치, 그리고 한 단계만 내려가도 투기등급이 되는 신용등급이다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-14-lynch.mp3" length="3723984" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-14-lynch</guid>
+      <pubDate>Mon, 14 Dec 2026 22:10:00 +0900</pubDate>
+      <itunes:duration>621</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/14(월) 코스닥 3.7% 회복, 코스피는 외국인에 막혀</title>
       <description>금요일 급락 뒤 첫 거래일, 코스닥은 외국인과 기관의 동반 매수로 낙폭을 모두 되찾았지만 코스피는 외국인이 7거래일째 팔면서 절반만 회복했다. 반등 재료는 셧다운 회피, 유가 하락, 중동 긴장 완화 같은 악재 완화였고 데이터센터 자금조달과 수출규제 문제는 그대로 남아 추세 반전보다 되돌림에 가깝다. 외국인은 삼성전자를 대거 팔면서 SK하이닉스는 순매수로 돌아서, 자사주 매입 종료와 마이크론 실적을 앞두고 반도체 안에서도 방향이 갈렸다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-16-pm2</guid>
       <pubDate>Tue, 17 Nov 2026 00:57:00 +0900</pubDate>
       <itunes:duration>566</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/16(월) 엔비디아 공백·AI 돈줄 경고에 반도체 급락</title>
-      <description>주말 사이 미국 시장 숫자는 금요일 마감 그대로였지만, 엔비디아 핵심 거래 상실 경고와 젠슨 황 복귀설, 연준 금융안정보고서의 AI 금융위험 경고, 데이터센터 차환 규모 축소 보도가 겹쳤다. 그 결과 월요일 한국장에서 코스피가 장중 3.6퍼센트, SK하이닉스가 7.5퍼센트 밀렸다. 반면 원/달러는 1,334원으로 안정적이어서 한국 약세가 환율보다 반도체 쏠림 문제라는 가설을 지지했다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-16-am.mp3" length="1654848" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-16-am</guid>
-      <pubDate>Mon, 16 Nov 2026 14:35:00 +0900</pubDate>
-      <itunes:duration>276</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
