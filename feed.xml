@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Tue, 15 Dec 2026 14:56:20 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:11:14 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/15(화) 외국인 3조 매도, 코스피 5,000 턱걸이</title>
+      <description>외국인이 8거래일째 2조 8천억 원어치를 팔았고, 그 물량을 받아 온 SK하이닉스 자사주 매입이 사실상 끝나 코스피는 장중 4.5% 빠졌다가 5,000선에서 마감했다. 오라클은 실적은 예상을 넘었지만 설비투자와 현금 소진이 커 인공지능 인프라 자금 걱정을 풀지 못했고, 해외 증권가에서는 유동성은 빠듯한데 성장은 식는다는 경계가 커졌다. 밤에 나온 미국 근원 생산자물가가 예상의 두 배로 올라 1월 금리 인상 명분이 하나 더 생겼다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-15-pm.mp3" length="3458592" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-15-pm</guid>
+      <pubDate>Wed, 16 Dec 2026 01:20:00 +0900</pubDate>
+      <itunes:duration>576</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/15(화) 반도체 3% 급락, 오라클은 시간외 안도</title>
       <description>미국 증시는 장 초반 반등을 지키지 못하고 S&amp;P 500이 7,000 아래로 내려갔고, 엔비디아 수출허가 취소 요구와 추가 금리 인상 발언에 반도체가 3% 넘게 빠졌다. 장 마감 뒤 오라클은 예상을 웃돈 실적과 2030회계연도까지의 자금 확보를 밝혀 데이터센터 금융 걱정을 일부 덜었다. 달러가 연중 최고로 강해진 가운데 코스피는 장중 5,000 아래로 밀렸고, SK하이닉스는 자사주 매입 마지막 날 지수보다 약했다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-17-am</guid>
       <pubDate>Tue, 17 Nov 2026 10:40:00 +0900</pubDate>
       <itunes:duration>271</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[린치] 11/16(월) 앱러빈 — 고성장</title>
-      <description>앱러빈은 게임 회사에서 직원 900명이 84% 이익률을 내는 광고 엔진으로 변신했고, 3분기 실적으로 성장 엔진이 멈췄다는 의심을 일단 숫자로 걷어냈다. 이야기가 이어지려면 포화된 게임 광고를 넘어 전자상거래 광고주의 지출이 공시 숫자로 확인돼야 한다. 함정은 날짜를 약속할 수 없는 모델 개선 의존과, 데이터 관행 문제가 애플·구글 플랫폼 정책과 맞물릴 위험이다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-16-lynch.mp3" length="3964176" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-16-lynch</guid>
-      <pubDate>Tue, 17 Nov 2026 01:00:00 +0900</pubDate>
-      <itunes:duration>661</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
