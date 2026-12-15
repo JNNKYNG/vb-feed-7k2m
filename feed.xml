@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Mon, 14 Dec 2026 22:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:56:20 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/15(화) 반도체 3% 급락, 오라클은 시간외 안도</title>
+      <description>미국 증시는 장 초반 반등을 지키지 못하고 S&amp;P 500이 7,000 아래로 내려갔고, 엔비디아 수출허가 취소 요구와 추가 금리 인상 발언에 반도체가 3% 넘게 빠졌다. 장 마감 뒤 오라클은 예상을 웃돈 실적과 2030회계연도까지의 자금 확보를 밝혀 데이터센터 금융 걱정을 일부 덜었다. 달러가 연중 최고로 강해진 가운데 코스피는 장중 5,000 아래로 밀렸고, SK하이닉스는 자사주 매입 마지막 날 지수보다 약했다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-15-am.mp3" length="1797840" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-15-am</guid>
+      <pubDate>Tue, 15 Dec 2026 15:05:00 +0900</pubDate>
+      <itunes:duration>300</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[딥다이브] 12/14(월) 오라클 — 우량 · 드러켄밀러 역풍</title>
       <description>오라클은 10년 동안 이익을 꾸준히 늘려 온 데이터베이스 우량주가 현금과 신용을 걸고 AI 데이터센터 임대 회사로 변신하는 중이다. 주가는 고점 대비 60% 넘게 빠져 이익의 15배까지 내려왔지만 최근 1년 잉여현금흐름은 약 마이너스 290억 달러이고, 성공하려면 최대 고객이 실제로 돈을 내고 설비투자가 정점을 지나 현금흐름이 흑자로 돌아서야 한다. 함정은 15~19년짜리 임차 의무와 5년짜리 고객 계약의 기간 불일치, 그리고 한 단계만 내려가도 투기등급이 되는 신용등급이다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-16-lynch</guid>
       <pubDate>Tue, 17 Nov 2026 01:00:00 +0900</pubDate>
       <itunes:duration>661</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 11/16(월) D램 소송까지 겹친 반도체 투매, 코스피 5,100</title>
-      <description>한국은 미국발 AI 반도체 할인을 몇 배로 키워 받았다. 금요일 미국 반도체 −3.4%에 코스피 −3.59%, 코스닥 −4.86%, SK하이닉스 −7.89%가 났고 메모리 3사 D램 담합 소송 기각 신청 거부 보도가 한국 고유 악재로 얹혔다. 호재 종목도 밀리고 연기금까지 매도에 선 것은 가격이 업종 단위 위험 축소로 정해지고 있다는 신호다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-16-pm2.mp3" length="3393309" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-16-pm2</guid>
-      <pubDate>Tue, 17 Nov 2026 00:57:00 +0900</pubDate>
-      <itunes:duration>566</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
