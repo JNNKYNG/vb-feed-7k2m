@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:11:14 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:35:02 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/16(수) 엔비디아 반토막, 다우·나스닥 연초比 마이너스</title>
+      <description>미국 3대 지수가 모두 내리며 다우와 나스닥이 연초 대비 마이너스로 돌아섰고, 엔비디아는 대중국 칩 수출 중단 보도에 10월 고점의 절반이 됐습니다. 근원 생산자물가가 예상의 두 배로 올랐지만 미국 2년 금리는 오히려 내려, 시장이 인상보다 성장 둔화를 더 걱정하기 시작했습니다. 저녁 가설 판정과 오늘 한국장 체크리스트, 놓치기 쉬운 신용 위험을 다룹니다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-16-am.mp3" length="1187280" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-16-am</guid>
+      <pubDate>Wed, 16 Dec 2026 14:31:00 +0900</pubDate>
+      <itunes:duration>198</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/15(화) 외국인 3조 매도, 코스피 5,000 턱걸이</title>
       <description>외국인이 8거래일째 2조 8천억 원어치를 팔았고, 그 물량을 받아 온 SK하이닉스 자사주 매입이 사실상 끝나 코스피는 장중 4.5% 빠졌다가 5,000선에서 마감했다. 오라클은 실적은 예상을 넘었지만 설비투자와 현금 소진이 커 인공지능 인프라 자금 걱정을 풀지 못했고, 해외 증권가에서는 유동성은 빠듯한데 성장은 식는다는 경계가 커졌다. 밤에 나온 미국 근원 생산자물가가 예상의 두 배로 올라 1월 금리 인상 명분이 하나 더 생겼다.</description>
@@ -67,15 +76,6 @@
       <guid isPermaLink="false">2026-12-13-pm2</guid>
       <pubDate>Sun, 13 Dec 2026 22:16:00 +0900</pubDate>
       <itunes:duration>503</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 12/13(일) 자사주 끝나는 주, 외국인 매도 멈출까</title>
-      <description>금요일 코스피 5.36% 급락은 이익 하향이 아니라 값매김과 수급의 하락이었다. 같은 주 코스피 12개월 이익 전망은 오히려 올랐지만, 개인 매수 여력이 줄어든 가운데 시장을 받쳐 온 SK하이닉스 자사주 매입이 15일 끝난다. 미국 반도체 반등이 월요일 한국으로 넘어오는지, 외국인 매도가 멈추는지가 이번 주 첫 확인점이다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-13-pm.mp3" length="2911824" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-12-13-pm</guid>
-      <pubDate>Sun, 13 Dec 2026 03:10:00 +0900</pubDate>
-      <itunes:duration>485</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
