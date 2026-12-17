@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Thu, 17 Dec 2026 02:02:49 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 14:20:59 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/17(목) 반도체만 날았다 — 나스닥 연초 대비 플러스 복귀</title>
+      <description>미·중 정상의 반도체 수출 확대 의향과 자빌·마이크론 재료에 필라델피아 반도체지수가 6% 가까이 뛰며 나스닥이 연초 대비 플러스로 돌아섰다. 그러나 나스닥 신저가 종목이 신고가의 9배였고, 12월 PMI는 9개월 최저로 꺾였다. 유가·금리·달러가 함께 올라 한국장에는 반도체 갭업과 원화 약세 압력이 동시에 닿는다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-17-am.mp3" length="1447776" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-17-am</guid>
+      <pubDate>Thu, 17 Dec 2026 14:25:00 +0900</pubDate>
+      <itunes:duration>241</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[딥다이브] 12/17(목) 아마존 — 우량 · 드러켄밀러 역풍</title>
       <description>아마존은 매출로는 소매업체지만 이익의 3분의 2를 클라우드에서 벌고, 그 클라우드가 6분기 연속 빨라져 39% 성장 중이다. 대신 한 해 2천억 달러 넘는 설비투자로 최근 1년 잉여현금흐름이 마이너스 424억 달러가 됐고 장기부채는 9개월 만에 2.6배로 늘었다. 싸 보이는 PER의 상당 부분이 AI 연구소 지분 평가이익이라는 점과 수주가 적자 AI 연구소 두 곳에 몰린 점이 함정이다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-18-pm</guid>
       <pubDate>Wed, 18 Nov 2026 21:00:00 +0900</pubDate>
       <itunes:duration>558</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/18(수) 엔비디아 가이던스 상회, 시간외 반등</title>
-      <description>미국 증시는 4거래일 연속 하락해 S&amp;P500이 7개월 만에 200일선을 밑돌았고, 하락은 소프트웨어·금융·건강보험이 주도했다. 장 마감 후 엔비디아가 4분기 매출 가이던스 1,300억 달러로 컨센서스를 약 4% 웃돌고 공급 약정 증가분이 주로 다년 메모리 조달이라고 밝혀 시간외 반등했다. 금리는 소폭 내렸지만 핵심 소매판매와 자본재 수입물가는 인플레 압력이 남아 있음을 보여준다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-18-am.mp3" length="1711152" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-18-am</guid>
-      <pubDate>Wed, 18 Nov 2026 10:50:00 +0900</pubDate>
-      <itunes:duration>285</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
