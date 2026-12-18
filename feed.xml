@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Fri, 18 Dec 2026 15:20:36 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:00:49 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/18(금) 마이크론 쇼크 흡수, 코스피 5,150 보합</title>
+      <description>간밤 엔비디아 급등으로 나스닥이 4% 넘게 올랐지만, 마이크론의 성장 둔화 신호와 중국 빅테크의 메모리 장기계약 축소 요구가 겹치며 코스피는 보합에 머물렀다. 돈은 반도체를 떠나 조선·자동차·건설·보안 등 개별 재료주로 순환했고 외국인은 11거래일째 순매도했다. 주가와 미국 금리가 동시에 급등한 가운데 오늘 밤 사상 최대 옵션 만기와 내일 오전 한미 정상회담이 다음 판정 이벤트다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-18-pm.mp3" length="3113712" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-18-pm</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 +0900</pubDate>
+      <itunes:duration>519</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/18(금) 엔비디아 12%·나스닥 4%↑, 금리도 함께 뛰었다</title>
       <description>미국 증시는 엔비디아 급등으로 S&amp;P 500 3.2%, 나스닥 4.1% 올랐지만 10년물 금리도 4.99%로 5%에 바짝 다가섰다. 유조선 공격에 따른 유가 급등과 강한 고용·수입물가 지표가 연준 1월 인상 기대를 키웠다. 마이크론은 호실적에도 성장 둔화로 시간외 6%대 하락했고, 오늘 국내 반도체는 갭 상승분을 장중 되돌렸다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-19-pm</guid>
       <pubDate>Thu, 19 Nov 2026 21:00:00 +0900</pubDate>
       <itunes:duration>535</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/19(목) 엔비디아 호실적에도 S&amp;P 5일째 하락</title>
-      <description>엔비디아는 호실적에도 2.95% 내렸고 AMD·브로드컴은 올라 AI 반도체 안에서 차별화가 이어졌다. 나스닥은 0.42% 반등했지만 S&amp;P 500은 5거래일 연속 하락, 다우는 관리의료주 급락에 1.11% 밀렸다. 10월 FOMC 의사록은 추가 인상에 폭넓게 공감했고 AI 부채를 금융안정 위험으로 짚었으며, 원유·금·구리가 동반 급락했다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-19-am.mp3" length="1819872" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-19-am</guid>
-      <pubDate>Thu, 19 Nov 2026 13:25:00 +0900</pubDate>
-      <itunes:duration>303</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
