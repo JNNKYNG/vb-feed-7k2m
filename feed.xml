@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:00:49 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:53:44 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[딥다이브] 12/18(금) 현대차 — 경기순환 · 드러켄밀러 역풍</title>
+      <description>현대차는 미국 매출 비중이 큰 하이브리드 강자지만 관세·원화 강세·판매 감소가 겹쳐 이익이 정점의 절반 근처로 내려왔고 주가는 장부가치의 0.6배까지 떨어졌다. 다시 좋아지려면 미국 판매 감소가 멈추고 관세가 15%에서 굳어지며 미국 현지 생산이 늘어야 한다. 함정은 이익률 가이던스 추가 하향과 주주환원 축소이며, 판정일은 1월 말 4분기 실적이다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-18-lynch.mp3" length="3302064" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-18-lynch</guid>
+      <pubDate>Fri, 18 Dec 2026 21:55:00 +0900</pubDate>
+      <itunes:duration>550</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/18(금) 마이크론 쇼크 흡수, 코스피 5,150 보합</title>
       <description>간밤 엔비디아 급등으로 나스닥이 4% 넘게 올랐지만, 마이크론의 성장 둔화 신호와 중국 빅테크의 메모리 장기계약 축소 요구가 겹치며 코스피는 보합에 머물렀다. 돈은 반도체를 떠나 조선·자동차·건설·보안 등 개별 재료주로 순환했고 외국인은 11거래일째 순매도했다. 주가와 미국 금리가 동시에 급등한 가운데 오늘 밤 사상 최대 옵션 만기와 내일 오전 한미 정상회담이 다음 판정 이벤트다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-20-am</guid>
       <pubDate>Fri, 20 Nov 2026 15:05:00 +0900</pubDate>
       <itunes:duration>242</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 11/19(목) 한중 협상·반도체 반등에 코스피 5,100선</title>
-      <description>미국은 매파적 연준 의사록과 50bp 인상 주장으로 긴축 경계가 커졌지만, 시장은 긴축이 경기를 꺾을 것을 의식해 장기금리를 끌어내렸다. 한국은 한중 서비스·투자 협상 타결과 오후 반도체 반등으로 긴축 부담을 뒤집었지만 외국인 순매도는 이어졌다. AI 안에서는 엔비디아 하락과 앤트로픽 공모 흥행이 동시에 나타나며 자금조달 구조와 수익성으로 종목을 가르는 흐름이 굳어지고 있다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-19-pm.mp3" length="3208413" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-19-pm</guid>
-      <pubDate>Thu, 19 Nov 2026 21:00:00 +0900</pubDate>
-      <itunes:duration>535</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
