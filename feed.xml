@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Sat, 19 Dec 2026 23:36:11 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 23:40:22 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/19(토) S&amp;P 1.5%↑ 이틀째 반등, 마이크론은 −6%</title>
+      <description>목요일 미국 반등은 낮은 순노출과 사상 최대 만기 앞 숏감마가 겹친 포지셔닝 랠리라는 해석이 나왔지만, 만기 당일인 금요일에도 S&amp;P 500은 1.46%, 나스닥은 1.92% 더 올랐다. 같은 날 마이크론은 성장 둔화와 중국 메모리 장기계약 재협상 보도로 6% 넘게 떨어져 AI 연산주와 메모리가 정반대로 움직였다. 미 2년 실질금리는 연중 최고, 10년물은 4.98%로 긴축 신호와 주가 반등의 엇박자가 이어지며, 다음 판정은 12/23 PCE 물가다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-19-pm.mp3" length="3237840" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-19-pm</guid>
+      <pubDate>Sat, 19 Dec 2026 23:39:00 +0900</pubDate>
+      <itunes:duration>540</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/19(토) 나스닥 이틀째 랠리, 마이크론만 −6%</title>
       <description>금요일 미국 증시는 나스닥 1.92%, S&amp;P 500 1.46% 오르며 이틀째 강세를 이어갔다. 그러나 반도체 안에서는 엔비디아가 2.5% 오른 반면 마이크론은 기대에 못 미친 가이던스와 중국 고객사의 메모리 계약 재협상 보도로 6.2% 빠졌다. 메모리 비중이 큰 한국 증시에는 지수 반등보다 불리한 조합이라 월요일 반도체 수급이 관건이다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-20-pm</guid>
       <pubDate>Fri, 20 Nov 2026 22:08:00 +0900</pubDate>
       <itunes:duration>541</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[린치] 11/20(금) AMD — 경기순환</title>
-      <description>AMD는 서버 칩에서 인텔을 밀어내고 AI 가속기에서 엔비디아의 거의 유일한 범용 대안으로 매출의 3분의 2를 데이터센터에서 번다. 이 이야기가 성공하려면 신형 가속기와 서버 랙이 대형 고객에게 계획대로 깔리고, 그 매출이 늘어난 재고와 장부 밖 약정을 소화할 만큼 현금으로 돌아와야 한다. 함정은 10년간 이익이 꾸준한 적 없는 경기순환 이력, 고객 워런트와 주식 인수에 따른 희석, 중국·동남아 수출 규제 노출이다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-20-lynch.mp3" length="3874989" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-20-lynch</guid>
-      <pubDate>Fri, 20 Nov 2026 21:53:00 +0900</pubDate>
-      <itunes:duration>646</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
