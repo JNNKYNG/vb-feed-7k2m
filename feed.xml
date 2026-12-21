@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Mon, 21 Dec 2026 12:22:05 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:24:47 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -22,6 +22,15 @@
       <guid isPermaLink="false">2026-12-21-am</guid>
       <pubDate>Mon, 21 Dec 2026 12:40:00 +0900</pubDate>
       <itunes:duration>234</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>[저녁] 12/21(월) 코스피 2%↑ 5,250 회복, 메모리 미국과 엇갈려</title>
+      <description>금요일 미국 증시는 AI·보안·소프트웨어와 지수 편입 수급으로 사흘째 올랐지만 마이크론 등 메모리와 제약은 역행했다. 미국 메모리 급락에도 월요일 한국 코스피와 삼성전자·SK하이닉스는 장중 상승하며 엇갈린 반응을 보였다. 연준 인사의 추가 인상 언급과 5% 선의 미 10년물 금리 등 긴축 신호는 그대로여서 23일 PCE 물가가 첫 시험대다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-21-pm.mp3" length="3035520" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-21-pm</guid>
+      <pubDate>Mon, 21 Dec 2026 12:23:00 +0900</pubDate>
+      <itunes:duration>506</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-21-pm</guid>
       <pubDate>Sat, 21 Nov 2026 21:50:00 +0900</pubDate>
       <itunes:duration>536</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/21(토) 엔비디아 회계조사 쇼크, 나스닥 −5.3%</title>
-      <description>엔비디아가 SEC 회계 조사 보도로 약 14% 급락하며 나스닥이 5.28%, S&amp;P 500이 3.70% 떨어졌고 VIX는 35를 넘었다. 독일 DAX도 7% 넘게 하락해 AI 매도가 전 세계로 번진 반면, 미 10년물 금리는 4.94%로 내려오고 유가는 이란 리스크로 올랐다. 월요일 한국장은 반도체 공급망의 하방 갭 압력과 금리 하락이라는 완충 요인이 맞서는 구도다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-21-am.mp3" length="1510848" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-21-am</guid>
-      <pubDate>Sat, 21 Nov 2026 15:00:00 +0900</pubDate>
-      <itunes:duration>252</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
