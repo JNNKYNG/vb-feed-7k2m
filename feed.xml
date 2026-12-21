@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Mon, 21 Dec 2026 21:01:13 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:55:05 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[딥다이브] 12/21(월) 삼성전자 — 경기순환 · 드러켄밀러 역풍</title>
+      <description>삼성전자는 역사상 가장 큰 이익을 내고 있고 그 이익의 거의 전부가 메모리 가격에서 나온다. 주가는 고점의 절반, PER은 10년 중 가장 싼 축이지만 이 회사에서 PER이 가장 낮았던 해는 늘 이익 정점이었다. 이야기가 이어지려면 장기계약의 가격 하한이 지켜져 이번 하강이 과거보다 얕다는 것이 1월 계약가와 4분기 실적으로 확인돼야 한다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-21-lynch.mp3" length="3475797" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-21-lynch</guid>
+      <pubDate>Mon, 21 Dec 2026 21:54:00 +0900</pubDate>
+      <itunes:duration>695</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/21(월) 코스피 2.7%↑ 5,290, 메모리·자동차 동반 반등</title>
       <description>미국 마이크론 급락으로 국내 메모리 매도 압력이 예상됐지만 반도체 수출 단가 호조에 삼성전자와 SK하이닉스가 오르며 코스피가 2.72% 상승했다. 다만 외국인은 12거래일 연속 순매도했고 상승은 기관이 이끌었다. 미 10년물 5% 안팎의 긴축 환경은 그대로여서 23일 PCE 물가가 다음 시험대다.</description>
@@ -445,15 +454,6 @@
       <guid isPermaLink="false">2026-11-27-lynch</guid>
       <pubDate>Fri, 27 Nov 2026 21:54:00 +0900</pubDate>
       <itunes:duration>659</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/27(금) 美 휴장 속 코스피 +3.4%·코스닥 +6.3% 반등</title>
-      <description>미국은 추수감사절로 현물 주식과 국채가 모두 쉬었고, 지수 CFD는 S&amp;P 500 +0.89%, 나스닥 100 +1.86%로 위험선호 회복 쪽으로 기울었다. 오늘 한국장은 장중 코스피 4,873(+3.43%), 코스닥 696.89(+6.28%)로 SK하이닉스와 삼성전자가 4%대 오르며 반등했다. AI 효과가 구현 단계에 머문다는 현장 관찰이 AI 투자 회수 논쟁에 무게를 더했다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-27-am.mp3" length="1407456" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-27-am</guid>
-      <pubDate>Fri, 27 Nov 2026 12:58:00 +0900</pubDate>
-      <itunes:duration>235</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
