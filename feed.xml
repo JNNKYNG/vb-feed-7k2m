@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Wed, 23 Dec 2026 20:14:05 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:03:38 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/23(수) 코스피 1%↑ 반등, 희토류·원전 순환매</title>
+      <description>코스피 0.97% 반등은 시장 회복이라기보다 반도체에서 희토류·원전·보험으로 옮겨 간 순환매였고, 상승을 이끈 건 연말 배당과 미래대응기금 기대를 업은 국내 기관이었다. 외국인의 14거래일 만의 순매수는 61억 원에 그쳤고, 반도체는 중국 보복 예고와 대만 급락에 상승분을 반납했다. 반등의 지속성은 오늘 밤 근원 PCE와 미 10년물 5% 안착 여부, 수출통제법 서명과 중국 대응에 달려 있다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-23-pm.mp3" length="3172317" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-23-pm</guid>
+      <pubDate>Wed, 23 Dec 2026 21:05:00 +0900</pubDate>
+      <itunes:duration>634</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/23(수) 수출통제·엔비디아 강등, 반도체 −4.6%</title>
       <description>미국 의회의 대중 반도체 수출통제 법안 통과와 엔비디아 신용등급 하향이 겹쳐 필라델피아 반도체지수가 4.57% 급락했지만 S&amp;P 500은 0.42% 하락에 그쳐 손상은 반도체·장비·광통신에 집중됐다. 장비주는 유지보수·부품까지 규제될 수 있다는 우려로 5~6% 떨어졌고 국내 소부장이 가장 민감하다. 소비자신뢰지수 쇼크에도 유가 급등으로 미 10년물 금리는 5%를 웃돌았다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-24-am</guid>
       <pubDate>Tue, 24 Nov 2026 13:35:00 +0900</pubDate>
       <itunes:duration>233</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[린치] 11/23(월) 마라 홀딩스 — 경기순환</title>
-      <description>마라 홀딩스는 싼 전기로 비트코인을 캐는 원자재 생산자로, 이익이 비트코인 가격을 그대로 따라가며 지금 매출 배수는 5년 중 가장 낮다. 이야기가 성공하려면 비트코인이 전력원가 약 4만 달러 위에 머물고, 내년 상반기 안에 AI 임대 계약이 서명되며, 증자 없이 2027년 상환 요구를 넘겨야 한다. 선행 PER 3배는 비트코인 평가이익에 기댄 경기순환주의 착시일 수 있다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-23-lynch.mp3" length="3712176" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-23-lynch</guid>
-      <pubDate>Mon, 23 Nov 2026 23:41:00 +0900</pubDate>
-      <itunes:duration>619</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
