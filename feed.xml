@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Wed, 23 Dec 2026 21:03:38 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:59:32 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[딥다이브] 12/23(수) 어플라이드 머티리얼즈 — 경기순환 · 드러켄밀러 역풍</title>
+      <description>반도체 공장의 거의 모든 공정 장비를 파는 어플라이드 머티리얼즈는 분기 매출 +53%, 네 번 연속 전망 상향으로 사상 최대 실적이지만 주가는 6월 고점보다 57% 낮다. 성공하려면 2027년 고객 설비투자 +30%가 집행되고 2028년 둔화가 완만해야 하며, 새 수출통제법이 지정된 중국 시설 밖으로 번지지 않아야 한다. 함정은 사이클 정점 이익 위에 선 '싼' 선행 PER과, 이익의 61%만 현금으로 남는 설비투자 부담이다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-23-lynch.mp3" length="3360117" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-23-lynch</guid>
+      <pubDate>Wed, 23 Dec 2026 22:00:00 +0900</pubDate>
+      <itunes:duration>672</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/23(수) 코스피 1%↑ 반등, 희토류·원전 순환매</title>
       <description>코스피 0.97% 반등은 시장 회복이라기보다 반도체에서 희토류·원전·보험으로 옮겨 간 순환매였고, 상승을 이끈 건 연말 배당과 미래대응기금 기대를 업은 국내 기관이었다. 외국인의 14거래일 만의 순매수는 61억 원에 그쳤고, 반도체는 중국 보복 예고와 대만 급락에 상승분을 반납했다. 반등의 지속성은 오늘 밤 근원 PCE와 미 10년물 5% 안착 여부, 수출통제법 서명과 중국 대응에 달려 있다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-25-am</guid>
       <pubDate>Wed, 25 Nov 2026 12:58:00 +0900</pubDate>
       <itunes:duration>272</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/24(화) 황 복귀에 엔비디아 +31%, 나스닥 +6.5%</title>
-      <description>엔비디아 이사회가 젠슨 황의 CEO 복귀를 발표하며 엔비디아 +31%, 필라델피아 반도체 +14%, 나스닥 +6.5%로 AI 인프라 전반이 급반등했다. 반면 위험선호 회복이 12월 인상 기대를 키워 미 2년물이 4.70%로 오르고 달러지수는 19개월 고점권에 올랐다. 저녁 가설 판정, 오늘 한국장 체크리스트, 엔비디아 지배구조라는 꼬리위험을 짚는다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-24-am.mp3" length="1398528" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-24-am</guid>
-      <pubDate>Tue, 24 Nov 2026 13:35:00 +0900</pubDate>
-      <itunes:duration>233</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
