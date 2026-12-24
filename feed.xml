@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Thu, 24 Dec 2026 15:51:37 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:21:03 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/24(목) 외국인 매도 재개, 피지컬 AI로 수급 이동</title>
+      <description>미·중 무역 휴전 연장과 미국 반도체 반등에도 외국인은 반도체를 다시 팔았고, 연중 최저 거래대금 속 돈은 CES를 앞둔 로봇·자율주행 등 피지컬 AI로 옮겨 갔다. 미국에서는 조정 종료와 강세장 재개를 선언하는 시각이 나왔지만, 그 근거는 연준 긴축 기조와 금리가 이미 정점을 지났다는 가정에 크게 기댄다. 근원 PCE 전년비 상승, 10년물 5.03%, 물가연동채 입찰 금리 급등은 아직 그 가정을 확인해 주지 않는다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-24-pm.mp3" length="3428352" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-24-pm</guid>
+      <pubDate>Thu, 24 Dec 2026 21:20:00 +0900</pubDate>
+      <itunes:duration>571</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/24(목) 다우 첫 5만, 반도체 반등·나스닥 1.1%↑</title>
       <description>미국 증시가 수출통제 쇼크 하루 만에 반도체 주도로 반등해 S&amp;P 500 +0.82%, 나스닥 +1.14%, 다우는 처음으로 5만 위에서 마감했다. 근원 PCE가 3년 만의 최고였는데도 11개 섹터가 모두 올랐고 유가는 약 3.6% 내렸다. 한국은 코스피 +0.44%였지만 SK하이닉스는 제자리로 미 반도체 반등의 전이가 약했다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-25-lynch</guid>
       <pubDate>Wed, 25 Nov 2026 21:55:00 +0900</pubDate>
       <itunes:duration>673</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 11/25(수) 외국인 2조 투매, 코스피 −6% 급락</title>
-      <description>하루 전 급등했던 AI 반도체주가 하루 만에 상승분을 반납했고, 계기는 수요 둔화가 아니라 2027~28년 메모리 공급과잉 논쟁과 AI 서버 마진 압박이었다. 외국인은 코스피에서 전날 매수액의 두 배 넘게 팔며 지수가 6% 넘게 빠졌고, 매도는 기판·전력기기·2차전지로 번졌다. 끈적한 물가와 연준 연속 인상 전망 속에 자금은 시장을 떠나기보다 바이오·소비재·보안으로 순환했다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-25-pm.mp3" length="3599949" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-25-pm</guid>
-      <pubDate>Wed, 25 Nov 2026 21:00:00 +0900</pubDate>
-      <itunes:duration>600</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
