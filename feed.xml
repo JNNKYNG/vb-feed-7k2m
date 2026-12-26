@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Thu, 24 Dec 2026 21:21:03 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 14:51:59 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/26(토) 산타랠리 속 반도체만 약세, 수출통제 서명 예고</title>
+      <description>크리스마스이브 미국 반일장에서 무역휴전 연장 기대로 다우·S&amp;P 500·나스닥이 모두 올랐지만 반도체지수는 약 0.9% 밀렸다. 트럼프 대통령이 대중국 반도체 수출통제 법안에 거부권 없이 서명하겠다고 밝혀 서명 시한 1월 1일을 앞두고 정책 리스크가 반도체 업종에 집중됐다. 미국 10년물 금리는 5.02% 안팎에서 보합이었고, 월요일 한국장은 외국인 반도체 수급과 배당 기준일 수급이 관건이다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-26-am.mp3" length="1320624" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-26-am</guid>
+      <pubDate>Sat, 26 Dec 2026 14:50:00 +0900</pubDate>
+      <itunes:duration>220</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/24(목) 외국인 매도 재개, 피지컬 AI로 수급 이동</title>
       <description>미·중 무역 휴전 연장과 미국 반도체 반등에도 외국인은 반도체를 다시 팔았고, 연중 최저 거래대금 속 돈은 CES를 앞둔 로봇·자율주행 등 피지컬 AI로 옮겨 갔다. 미국에서는 조정 종료와 강세장 재개를 선언하는 시각이 나왔지만, 그 근거는 연준 긴축 기조와 금리가 이미 정점을 지났다는 가정에 크게 기댄다. 근원 PCE 전년비 상승, 10년물 5.03%, 물가연동채 입찰 금리 급등은 아직 그 가정을 확인해 주지 않는다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-26-am</guid>
       <pubDate>Thu, 26 Nov 2026 08:55:00 +0900</pubDate>
       <itunes:duration>269</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[린치] 11/25(수) 델 테크놀로지스 — 경기순환</title>
-      <description>델은 1년 만에 PC 회사에서 AI 서버 회사로 변신했고, 출하를 기다리는 AI 주문이 1,323억 달러 쌓여 있다. 이 이야기가 성공하려면 잔고가 제때 출하되고 부품 원가가 판가로 넘어가며 신생 클라우드 고객이 고금리 속에서도 돈을 갚아야 한다. 함정은 수주 정체·재고 급증·마진 하락 예고가 겹친 지금 숫자가 사이클 정점의 숫자일 수 있다는 점이다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-25-lynch.mp3" length="4039293" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-25-lynch</guid>
-      <pubDate>Wed, 25 Nov 2026 21:55:00 +0900</pubDate>
-      <itunes:duration>673</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
