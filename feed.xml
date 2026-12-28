@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Mon, 28 Dec 2026 16:14:42 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:58:36 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 12/28(월) 수출통제법 발효 수순, 반도체發 코스피 2% 하락</title>
+      <description>미국의 대중국 반도체 수출통제법이 서명 없이 자동 발효되는 수순에 들어가면서 삼성전자·SK하이닉스가 2.7~3.7% 내렸고 코스피는 2.05% 하락한 5,139로 마감했다. 개인이 반도체 두 종목을 1.8조 원 가까이 판 반면 외국인과 기관은 순매수했지만, 배당부 마지막 날이라 견해 매수인지는 아직 판단하기 어렵다. 쿠바 공습 보도와 31일 새벽 FOMC 의사록이 연말 금리·유가 경로의 변수다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-28-pm.mp3" length="2615904" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-28-pm</guid>
+      <pubDate>Mon, 28 Dec 2026 20:54:00 +0900</pubDate>
+      <itunes:duration>436</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 12/28(월) 연휴 중 中 보복 예고, 반도체 수출통제 서명 임박</title>
       <description>미국은 12/24 반일장에서 무역 휴전 연장으로 다우·S&amp;P 500·나스닥이 모두 올랐지만 반도체는 역행했고, 이후 12/25 휴장과 주말을 지났다. 연휴 중 트럼프 대통령이 수출통제현대화법 서명을 공언했고 중국 상무부가 대응 조치를 예고했으며, EU는 동맹국 동등 통제 요구를 역외 적용이라 비판했다. 미 10년물은 5.03% 안팎으로 5% 위를 유지했고, 오늘 한국장은 반도체 외국인 수급과 배당 막차 수급이 관건이다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-11-27-lynch</guid>
       <pubDate>Fri, 27 Nov 2026 21:54:00 +0900</pubDate>
       <itunes:duration>659</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 11/27(금) 美 휴장 속 코스피 +3.4%·코스닥 +6.3% 반등</title>
-      <description>미국은 추수감사절로 현물 주식과 국채가 모두 쉬었고, 지수 CFD는 S&amp;P 500 +0.89%, 나스닥 100 +1.86%로 위험선호 회복 쪽으로 기울었다. 오늘 한국장은 장중 코스피 4,873(+3.43%), 코스닥 696.89(+6.28%)로 SK하이닉스와 삼성전자가 4%대 오르며 반등했다. AI 효과가 구현 단계에 머문다는 현장 관찰이 AI 투자 회수 논쟁에 무게를 더했다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-27-am.mp3" length="1407456" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-27-am</guid>
-      <pubDate>Fri, 27 Nov 2026 12:58:00 +0900</pubDate>
-      <itunes:duration>235</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
