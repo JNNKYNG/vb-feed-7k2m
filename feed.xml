@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Thu, 31 Dec 2026 02:30:35 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:34:14 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 12/31(목) 매파 의사록에 미 증시 사흘째 하락</title>
+      <description>12월 FOMC 의사록에서 대부분 위원이 추가 인상이 적절하다고 본 것이 확인되며 S&amp;P 500 −0.84%, 나스닥 −0.83%, 다우 −0.98%로 미국 증시가 사흘째 밀렸다. 2년물은 내리고 10년물 5.08%·30년물 5.49%는 올라 장기금리 상승의 무게가 기간 프리미엄 쪽으로 기울었고, 반도체는 엔비디아 주문 취소 보도와 마이크론 약세로 부진했다. 한국 증시는 12/31·1/1 휴장이라 야간선물 −1.33%가 가리키는 1월 4일 시초가와 휴장 중 수출통제법 발효·중국 공장 장비 반입 허가 갱신 여부가 관건이다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-31-am.mp3" length="1739664" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-31-am</guid>
+      <pubDate>Thu, 31 Dec 2026 13:50:00 +0900</pubDate>
+      <itunes:duration>290</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[딥다이브] 12/30(수) 크라우드스트라이크 — 고성장 · 드러켄밀러 역풍</title>
       <description>크라우드스트라이크는 큰 사고를 겪고도 고객을 지켰고, 총액 계약으로 판매 방식을 바꿔 순신규 반복 매출 성장을 1년 만에 58%까지 끌어올렸다. 하지만 선행 PER 약 160배, PEG 5 이상으로 가격은 그 가속이 오래 이어진다는 가정을 이미 깔고 있다. 이야기가 이어지려면 내년 보수적 전망을 다시 크게 넘고, 총액 계약 재계약이 계단이 아닌 경사로임을 보이고, 지스케일러 인수가 희석보다 큰 시너지를 내야 한다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-12-01-am</guid>
       <pubDate>Tue, 01 Dec 2026 11:05:00 +0900</pubDate>
       <itunes:duration>254</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[딥다이브] 11/30(월) 마이크론 — 경기순환 · 드러켄밀러 역풍</title>
-      <description>마이크론은 AI 데이터센터가 메모리를 빨아들이면서 1년 만에 매출 3.6배, 영업이익률 75%가 된 회사다. 이번 호황에서 다년 선지급 계약과 680억 달러 순현금이라는 다음 바닥 대비 장치를 만들었지만, 2027년의 부족이 2028년 신규 공장 물량까지 흡수해야 이야기가 이어진다. 함정은 4배도 안 되는 선행 주가수익배수 자체로, 이익 증가율은 이미 꺾였고 주가가 그것을 먼저 반영하고 있다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-11-30-lynch.mp3" length="3804912" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-11-30-lynch</guid>
-      <pubDate>Mon, 30 Nov 2026 21:58:00 +0900</pubDate>
-      <itunes:duration>634</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
