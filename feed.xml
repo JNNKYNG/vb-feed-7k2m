@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Fri, 01 Jan 2027 11:13:10 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:53:19 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[저녁] 1/1(금) 신정 휴장, 미 금리 단·장기 동반 상승</title>
+      <description>신정으로 한국과 미국 증시가 모두 쉰 날, 작년 마지막 거래일의 흔적은 금리 상승이 장기물에서 단기물로 번졌다는 점을 보여줍니다. 미국 2년물 4.98%, 10년물 5.20%로 둘 다 0.13%포인트가량 올라 1월 연준 인상 가능성이 더 강하게 반영되기 시작했습니다. 같은 날 구리·희토류 광산주는 급등하고 저가 항공사는 급락해, 관세와 중동 긴장에 따른 원자재 가격 상승이 시장의 앞뒷면을 갈랐습니다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2027-01-01-pm.mp3" length="3263184" type="audio/mpeg" />
+      <guid isPermaLink="false">2027-01-01-pm</guid>
+      <pubDate>Sat, 02 Jan 2027 02:52:00 +0900</pubDate>
+      <itunes:duration>544</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[아침] 1/1(금) 미 증시 연말 −0.9%, 10년물 5.2%</title>
       <description>미국 증시가 올해 마지막 거래일에 S&amp;P 500 −0.9%, 나스닥 −1%로 마감하며 S&amp;P가 넉 달 연속 월간 하락으로 한 해를 닫았다. 같은 날 미 10년물은 14bp 뛰어 5.2%가 됐고 마이크론·엔비디아 등 반도체가 지수보다 약했다. 한국은 휴장이라 이 흐름과 야간선물 약세가 1월 4일 시초가에 한꺼번에 반영된다.</description>
@@ -544,15 +553,6 @@
       <guid isPermaLink="false">2026-12-03-am</guid>
       <pubDate>Thu, 03 Dec 2026 12:10:00 +0900</pubDate>
       <itunes:duration>235</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 12/2(수) 반도체·전력 5일 상승, 금리 5% 재돌파</title>
-      <description>AI 반도체와 전력 인프라가 미국과 한국 증시를 동시에 끌어올렸지만, 미 10년물 금리는 5.07%로 5%를 재돌파하고 유가는 87달러대로 올라 12월 금리 인상이 가격에 반영됐다. 코스피는 장중 3.3%에서 1.22%로 밀리며 이틀째 윗꼬리를 남겼고, 외국인은 반도체 대형주만 사고 금융투자는 팔았다. 오늘의 반등은 넓은 위험선호가 아니라 메모리 공급부족 서사에 집중된 좁은 랠리이며, 금요일 엔비디아 청문회와 고용보고서가 첫 시험대다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-02-pm.mp3" length="3325824" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-12-02-pm</guid>
-      <pubDate>Wed, 02 Dec 2026 21:00:00 +0900</pubDate>
-      <itunes:duration>554</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
