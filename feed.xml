@@ -5,7 +5,7 @@
     <link>https://jnnkyng.github.io/vb-feed-7k2m/</link>
     <language>ko</language>
     <description>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</description>
-    <lastBuildDate>Thu, 31 Dec 2026 21:02:42 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:13:10 +0900</lastBuildDate>
     <atom:link href="https://jnnkyng.github.io/vb-feed-7k2m/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:author>Claude</itunes:author>
     <itunes:summary>매일 아침 08:30·저녁 20:50, 월·수·금 밤 린치 딥다이브 — KST 자동 생성되는 한국어 투자 브리핑. 분석·관찰이며 투자 권유가 아님</itunes:summary>
@@ -15,6 +15,15 @@
     <itunes:category text="Business">
       <itunes:category text="Investing" />
     </itunes:category>
+    <item>
+      <title>[아침] 1/1(금) 미 증시 연말 −0.9%, 10년물 5.2%</title>
+      <description>미국 증시가 올해 마지막 거래일에 S&amp;P 500 −0.9%, 나스닥 −1%로 마감하며 S&amp;P가 넉 달 연속 월간 하락으로 한 해를 닫았다. 같은 날 미 10년물은 14bp 뛰어 5.2%가 됐고 마이크론·엔비디아 등 반도체가 지수보다 약했다. 한국은 휴장이라 이 흐름과 야간선물 약세가 1월 4일 시초가에 한꺼번에 반영된다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2027-01-01-am.mp3" length="1542960" type="audio/mpeg" />
+      <guid isPermaLink="false">2027-01-01-am</guid>
+      <pubDate>Fri, 01 Jan 2027 11:30:00 +0900</pubDate>
+      <itunes:duration>257</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>[저녁] 12/31(목) 한국 휴장 속 물가 2.9% 깜짝, 미 장기금리 5%대</title>
       <description>한국이 휴장한 연말, 선진국은 다시 금리를 올리는 쪽으로 돌아섰고 중국만 디플레이션 쪽으로 가는 비대칭이 뚜렷해졌다. 연준 의사록은 1월 연속 인상 가능성을 키웠고 일본은행도 3월·6월 추가 인상이 거론되는 반면, 중국은 10년물 금리 사상 최저와 2%대 실질 성장 추정 속에 재정을 조였다. 한국은 12월 소비자물가가 2.9%로 예상을 넘어섰고, 코스피는 반도체에서 바이오·2차전지로 자금이 옮겨 가며 한 해를 마쳤다.</description>
@@ -439,6 +448,15 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>[아침] 12/8(화) 엔비디아 악재에 메모리 고점론까지, 반도체 이틀째 급락</title>
+      <description>나스닥 −1.49%, 필라델피아 반도체지수 −3.96%로 반도체 매도가 이틀째 이어졌다. 엔비디아 분기보고서 지연 사유가 내부통제 취약점과 수출규정 문제로 구체화됐고, 메모리 가격 12개월 내 정점 전망에 마이크론이 6.81% 내렸다. 미 금리는 목요일 FOMC·CPI를 앞두고 거의 움직이지 않았다.</description>
+      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-08-am.mp3" length="1463760" type="audio/mpeg" />
+      <guid isPermaLink="false">2026-12-08-am</guid>
+      <pubDate>Tue, 08 Dec 2026 09:50:00 +0900</pubDate>
+      <itunes:duration>244</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>[딥다이브] 12/7(월) 브로드컴 — 고성장 · 드러켄밀러 역풍</title>
       <description>브로드컴은 빅테크가 자체 AI 칩을 만들 때 설계와 네트워크를 대주는 회사로, 10년간 주당 잉여현금흐름을 꾸준히 불렸고 지금은 매출이 86% 늘면서 선행 PER이 5년 중앙값 수준이다. 이야기가 이어지려면 12/10 실적에서 FY27 AI 매출 약 1,150억 달러 전망이 유지되고, 금리 인상기에도 고객들의 자금조달이 버텨야 한다. 함정은 성장의 상당 부분을 소수 고객이 떠받치고 그중 일부가 브로드컴의 보증에 기댄다는 점이다.</description>
       <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-07-lynch.mp3" length="3546288" type="audio/mpeg" />
@@ -535,24 +553,6 @@
       <guid isPermaLink="false">2026-12-02-pm</guid>
       <pubDate>Wed, 02 Dec 2026 21:00:00 +0900</pubDate>
       <itunes:duration>554</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[저녁] 12/1(화) 수출 역대 최대, 코스피 1.2%↑…5,300은 반납</title>
-      <description>11월 수출이 1,216억 달러로 두 배 늘며 반도체 호황이 숫자로 확인됐지만, 오후 오픈AI 자금 조달 난항 보도에 반도체 대형주가 상승폭을 반납했습니다. 같은 메모리를 두고 한쪽은 이미 불황을 반영한 저평가로, 미국 무역대표부는 과잉 증설로 보는 정반대 해석이 나왔습니다. 미국은 단기 금리가 오르고 12월 인상이 거의 확실시되는 긴축 국면이라, 이번 반등은 금리 상승을 이겨내야 하는 구조입니다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-01-pm.mp3" length="3578112" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-12-01-pm</guid>
-      <pubDate>Tue, 01 Dec 2026 21:01:00 +0900</pubDate>
-      <itunes:duration>596</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>[아침] 12/1(화) 알파벳·메모리發 AI 반등, 나스닥 +1.45%</title>
-      <description>미국 증시는 나스닥 +1.45%, S&amp;P500 +0.65%로 올랐지만 상승의 대부분이 메모리·스토리지, 알파벳, 보안·전력 등 AI 관련주에 집중됐고 필수소비재·부동산은 내렸다. 동시에 미 2년물 금리가 4.76%로 오르고 달러인덱스가 2025년 3월 이후 고점을 찍으며 연준 인상 기대가 커졌다. 금리 인상을 가격에 넣으면서도 AI 하드웨어는 계속 사는 장으로, 한국 메모리 대형주에는 우호적이지만 다른 업종과의 괴리가 커졌다.</description>
-      <enclosure url="https://jnnkyng.github.io/vb-feed-7k2m/episodes/2026-12-01-am.mp3" length="1522656" type="audio/mpeg" />
-      <guid isPermaLink="false">2026-12-01-am</guid>
-      <pubDate>Tue, 01 Dec 2026 11:05:00 +0900</pubDate>
-      <itunes:duration>254</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
